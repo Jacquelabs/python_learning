@@ -1,0 +1,6 @@
+numero1 =int(input("Digite o primeiro número"))
+numero2 =int(input("Digite o segundo número"))
+print("Soma:", número1 + número2) 
+print("Subtração:", número1 - número2)
+print("Multiplicação:", número1 * número2)
+print("Divisão:", número1 / número2)
